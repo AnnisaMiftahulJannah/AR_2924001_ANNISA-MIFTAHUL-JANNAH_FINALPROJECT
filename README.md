@@ -1,1 +1,0 @@
-# AR_2924021_AwaAimasugira_FinalProject
